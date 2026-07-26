@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="원두 공으로 커피 블록을 깨고 수동 그라인더 분쇄도 정보를 얻는 벽돌깨기 게임">
+  <title>빈 브레이커 | 캠프 브루</title>
+  <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./standalone.css"></head>
+<body data-game="breaker">
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="logo" href="./">캠프브루 <b>빈 브레이커</b></a>
+      <nav><a href="#temporary-product">수동 그라인더 보기</a></nav>
+    </div>
+  </header>
+  <main class="cabinet">
+    <section class="game-info">
+      <div><h1 id="gameTitle"></h1><p id="genre"></p></div>
+      <div class="badge">정보 제공 게임</div>
+    </section>
+    <div class="screen-wrap">
+      <div class="screen" id="screen">
+        <div class="hud"><span>SCORE <b id="score">000000</b></span><span id="time">TIME 30</span></div>
+        <canvas id="gameCanvas"></canvas>
+        <div class="overlay" id="overlay">
+          <div>
+            <div class="insert">INSERT COIN</div>
+            <h2>빈 브레이커</h2>
+            <p>원두 공으로 커피 블록을 깨고 맛에 맞는 분쇄도 조절 정보를 받으세요.</p>
+            <button class="start" type="button">게임 시작</button>
+          </div>
+        </div>
+      </div>
+      <div class="controls"><button data-key="left">◀ 이동</button><button data-key="right">이동 ▶</button></div>
+    </div>
+    <section class="instructions">
+      <h3>게임방법</h3>
+      <p id="guide"></p>
+    </section>
+  </main>
+  <section class="product-landing" id="temporary-product">
+    <div class="product-copy">
+      <p class="product-label">GAME TO PRODUCT</p>
+      <h2>게임에서 익힌 조절을<br>실제 한 잔으로</h2>
+      <p>시거나 쓰게 나온 커피는 분쇄도를 한 칸만 바꿔도 달라집니다. 숫자를 외우지 않고 맛의 방향으로 조절하는 입문용 그라인더입니다.</p>
+      <ul>
+        <li>드립 기본값에서 한 칸씩 조절하는 쉬운 다이얼</li>
+        <li>캠핑과 외출에 부담 없는 휴대형 수동 구조</li>
+        <li>브러시와 에어백으로 간편한 사용 후 정리</li>
+      </ul>
+      <a class="product-cta" href="#product-ready">맛 조절이 쉬운 수동 그라인더 보기 →</a>
+      <small id="product-ready">수업용 임시 상품 소개입니다. 실제 상세페이지 주소가 준비되면 이 버튼에 연결합니다.</small>
+    </div>
+    <div class="grinder-art" aria-label="수동 커피 그라인더 모형"><span class="handle"></span><span class="lid"></span><span class="body"></span><span class="dial">1</span><span class="cup-base"></span></div>
+  </section>
+  <script></script>
+  <script src="./game.js"></script>
+</body>
+</html>
+
